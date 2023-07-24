@@ -1,6 +1,6 @@
 # https://platzi.com/clases/3221-pensamiento-logico/50674-multiplicacion-y-division-de-binarios/
 
-# Créditos a Jesús Omar Villaseñor Carrillo
+# Créditos a Jesús Omar Villaseñor Carrillo.
 
 def sumar_binarios(a, b):
     # Convierte a enteros los valores binarios de entrada
